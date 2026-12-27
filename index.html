@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>هفته‌نگار - ردیاب عادات من</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <div class="header-titles">
+                <h1 class="main-title">هفته‌نگار من</h1>
+                <p class="subtitle">ردیابی عادات فردی و نظم هفتگی</p>
+            </div>
+            <div class="badge-date">۵ تا ۱۱ دی ۱۴۰۳</div>
+        </header>
+
+        <section class="stats-grid">
+            <div class="stat-card">
+                <span class="stat-label">پیشرفت کل هفته</span>
+                <span class="stat-value" id="totalProgress">۰٪</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-label">تیک‌های امروز (شنبه)</span>
+                <span class="stat-value" id="todayDone">۰ از ۰</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-label">بهترین پیوستگی</span>
+                <span class="stat-value" id="bestStreak">۰ روز</span>
+            </div>
+        </section>
+
+        <section class="add-box">
+            <form id="addHabitForm" class="habit-form">
+                <input type="text" id="habitTitleInput" class="habit-input"
+                    placeholder="عنوان عادت جدید را بنویسید (مثلاً: پیاده‌روی)..." autocomplete="off">
+                <button type="submit" class="btn btn-primary">افزودن عادت</button>
+            </form>
+        </section>
+
+        <main class="habits-section">
+            <div class="section-bar">
+                <h2 class="section-title">لیست عادات فعال</h2>
+                <button id="resetChecksBtn" class="btn btn-secondary">ریست تیک‌های هفته</button>
+            </div>
+
+            <div class="week-head-row">
+                <span class="head-spacer"></span>
+                <div class="days-label-group">
+                    <span>ش</span>
+                    <span>ی</span>
+                    <span>د</span>
+                    <span>س</span>
+                    <span>چ</span>
+                    <span>پ</span>
+                    <span>ج</span>
+                </div>
+                <span class="head-spacer-end"></span>
+            </div>
+
+            <div id="habitsList" class="habits-list"></div>
+
+            <div id="emptyState" class="empty-state hidden">
+                <p>هنوز هیچ عادتی اضافه نکرده‌اید! اولین عادت را از فرم بالا ثبت کنید.</p>
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
